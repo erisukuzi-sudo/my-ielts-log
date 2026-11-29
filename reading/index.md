@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-11-28 - [Science] No elevated lead levels in drinking water following Iowa explosion, EPA finds](./2026-11-28-Science-no-elevated-lead-levels-in-drinking-water-followin.md)
+* [2026-11-28 - [Technology] Pensions and benefits services still down after 'cyber incident'](./2026-11-28-Technology-pensions-and-benefits-services-still-down-after--c.md)
+* [2026-11-29 - [Education] Pupils to learn financial literacy and how to spot misinformation](./2026-11-29-Education-pupils-to-learn-financial-literacy-and-how-to-spot.md)
+* [2026-11-28 - [Arts] Carly Rae Jepsen's viral hit proves what fans knew all along](./2026-11-28-Arts-carly-rae-jepsen-s-viral-hit-proves-what-fans-knew.md)
 * [2026-11-28 - [Science] Hundreds of thousands still without power a day after US slammed with Thanksgiving storms](./2026-11-28-Science-hundreds-of-thousands-still-without-power-a-day-af.md)
 * [2026-11-28 - [Technology] How gamers are using AI and leaked files to clone Grand Theft Auto 6](./2026-11-28-Technology-how-gamers-are-using-ai-and-leaked-files-to-clone-.md)
 * [2026-11-28 - [Education] Set time aside for children to read for pleasure, schools to be told](./2026-11-28-Education-set-time-aside-for-children-to-read-for-pleasure--.md)
