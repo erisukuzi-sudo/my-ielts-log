@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-11-30 - [Science] Flights delayed across US on one of busiest travel days of the year](./2026-11-30-Science-flights-delayed-across-us-on-one-of-busiest-travel.md)
+* [2026-11-30 - [Education] Government to unveil 'once-in-a-generation' curriculum overhaul](./2026-11-30-Education-government-to-unveil--once-in-a-generation--curric.md)
+* [2026-11-29 - [Arts] Huw Edwards documentary does him few favours - and leaves questions for Channel 4](./2026-11-29-Arts-huw-edwards-documentary-does-him-few-favours---and.md)
 * [2026-11-28 - [Science] No elevated lead levels in drinking water following Iowa explosion, EPA finds](./2026-11-28-Science-no-elevated-lead-levels-in-drinking-water-followin.md)
 * [2026-11-28 - [Technology] Pensions and benefits services still down after 'cyber incident'](./2026-11-28-Technology-pensions-and-benefits-services-still-down-after--c.md)
 * [2026-11-29 - [Education] Pupils to learn financial literacy and how to spot misinformation](./2026-11-29-Education-pupils-to-learn-financial-literacy-and-how-to-spot.md)
