@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-01 - [Science] Los Angeles braces for 'life-threatening' storms and flash floods](./2026-12-01-Science-los-angeles-braces-for--life-threatening--storms-a.md)
+* [2026-12-01 - [Technology] How Nvidia became a money-making machine worth trillions](./2026-12-01-Technology-how-nvidia-became-a-money-making-machine-worth-tri.md)
+* [2026-11-30 - [Education] New curriculum will prepare 'children for the future', minister tells MPs](./2026-11-30-Education-new-curriculum-will-prepare--children-for-the-futu.md)
+* [2026-12-01 - [Arts] Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary ](./2026-12-01-Arts-nandy-will-demand-explanation-from-channel-4-if-hu.md)
 * [2026-11-30 - [Science] Flights delayed across US on one of busiest travel days of the year](./2026-11-30-Science-flights-delayed-across-us-on-one-of-busiest-travel.md)
 * [2026-11-30 - [Education] Government to unveil 'once-in-a-generation' curriculum overhaul](./2026-11-30-Education-government-to-unveil--once-in-a-generation--curric.md)
 * [2026-11-29 - [Arts] Huw Edwards documentary does him few favours - and leaves questions for Channel 4](./2026-11-29-Arts-huw-edwards-documentary-does-him-few-favours---and.md)
