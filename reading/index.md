@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-02 - [Science] Surfers, sinkholes and rescue missions - California battered by storms](./2026-12-02-Science-surfers--sinkholes-and-rescue-missions---californi.md)
+* [2026-12-02 - [Technology] Canada warns some public websites may go offline after AI cyber threats](./2026-12-02-Technology-canada-warns-some-public-websites-may-go-offline-a.md)
+* [2026-12-02 - [Education] Badenoch brands school plans 'evil' in angry clash with PM](./2026-12-02-Education-badenoch-brands-school-plans--evil--in-angry-clash.md)
+* [2026-12-02 - [Arts] How Sir Michael Caine had the last laugh with his film flops](./2026-12-02-Arts-how-sir-michael-caine-had-the-last-laugh-with-his-.md)
 * [2026-12-01 - [Science] Los Angeles braces for 'life-threatening' storms and flash floods](./2026-12-01-Science-los-angeles-braces-for--life-threatening--storms-a.md)
 * [2026-12-01 - [Technology] How Nvidia became a money-making machine worth trillions](./2026-12-01-Technology-how-nvidia-became-a-money-making-machine-worth-tri.md)
 * [2026-11-30 - [Education] New curriculum will prepare 'children for the future', minister tells MPs](./2026-11-30-Education-new-curriculum-will-prepare--children-for-the-futu.md)
