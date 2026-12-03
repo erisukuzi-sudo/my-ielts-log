@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-03 - [Science] Carney abandons 2030 climate target as his major projects bill advances](./2026-12-03-Science-carney-abandons-2030-climate-target-as-his-major-p.md)
+* [2026-12-03 - [Technology] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](./2026-12-03-Technology-jensen-huang-says-ai-chips-were-smuggled-into-chin.md)
+* [2026-12-03 - [Education] Children still being left behind because of where they live, Ofsted warns](./2026-12-03-Education-children-still-being-left-behind-because-of-where-.md)
+* [2026-12-03 - [Arts] David Jason says online allegations of being sexual predator are 'nasty and false'](./2026-12-03-Arts-david-jason-says-online-allegations-of-being-sexua.md)
 * [2026-12-02 - [Science] Surfers, sinkholes and rescue missions - California battered by storms](./2026-12-02-Science-surfers--sinkholes-and-rescue-missions---californi.md)
 * [2026-12-02 - [Technology] Canada warns some public websites may go offline after AI cyber threats](./2026-12-02-Technology-canada-warns-some-public-websites-may-go-offline-a.md)
 * [2026-12-02 - [Education] Badenoch brands school plans 'evil' in angry clash with PM](./2026-12-02-Education-badenoch-brands-school-plans--evil--in-angry-clash.md)
