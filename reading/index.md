@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-04 - [Science] Refinery closing 'proves' Scotland needs carbon capture, says new boss ](./2026-12-04-Science-refinery-closing--proves--scotland-needs-carbon-ca.md)
+* [2026-12-04 - [Technology] Game companies told to do more to protect children from loot boxes](./2026-12-04-Technology-game-companies-told-to-do-more-to-protect-children.md)
+* [2026-12-04 - [Arts] BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate](./2026-12-04-Arts-bbc-boss-warns-of--real-jeopardy--for-uk-media-ami.md)
 * [2026-12-03 - [Science] Carney abandons 2030 climate target as his major projects bill advances](./2026-12-03-Science-carney-abandons-2030-climate-target-as-his-major-p.md)
 * [2026-12-03 - [Technology] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](./2026-12-03-Technology-jensen-huang-says-ai-chips-were-smuggled-into-chin.md)
 * [2026-12-03 - [Education] Children still being left behind because of where they live, Ofsted warns](./2026-12-03-Education-children-still-being-left-behind-because-of-where-.md)
