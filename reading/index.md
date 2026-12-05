@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-04 - [Science] Two people and dog rescued from fast moving floodwaters in Arizona](./2026-12-04-Science-two-people-and-dog-rescued-from-fast-moving-floodw.md)
+* [2026-12-05 - [Technology] The biggest revelations of Jensen Huang's week in Washington](./2026-12-05-Technology-the-biggest-revelations-of-jensen-huang-s-week-in-.md)
+* [2026-12-04 - [Education] Government backs proposed law extending compulsory sex education to 18](./2026-12-04-Education-government-backs-proposed-law-extending-compulsory.md)
+* [2026-12-04 - [Arts] Celine Dion announces first UK concerts in eight years](./2026-12-04-Arts-celine-dion-announces-first-uk-concerts-in-eight-y.md)
 * [2026-12-04 - [Science] Refinery closing 'proves' Scotland needs carbon capture, says new boss ](./2026-12-04-Science-refinery-closing--proves--scotland-needs-carbon-ca.md)
 * [2026-12-04 - [Technology] Game companies told to do more to protect children from loot boxes](./2026-12-04-Technology-game-companies-told-to-do-more-to-protect-children.md)
 * [2026-12-04 - [Arts] BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate](./2026-12-04-Arts-bbc-boss-warns-of--real-jeopardy--for-uk-media-ami.md)
