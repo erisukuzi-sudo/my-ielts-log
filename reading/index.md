@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-06 - [Science] Five celestial events to look out for this winter](./2026-12-06-Science-five-celestial-events-to-look-out-for-this-winter.md)
+* [2026-12-06 - [Technology] Hits, misses and hidden gems - the games that made 2026](./2026-12-06-Technology-hits--misses-and-hidden-gems---the-games-that-made.md)
+* [2026-12-05 - [Arts] 15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham](./2026-12-05-Arts-15-pop-culture-moments-that-defined-2026---from-ba.md)
 * [2026-12-04 - [Science] Two people and dog rescued from fast moving floodwaters in Arizona](./2026-12-04-Science-two-people-and-dog-rescued-from-fast-moving-floodw.md)
 * [2026-12-05 - [Technology] The biggest revelations of Jensen Huang's week in Washington](./2026-12-05-Technology-the-biggest-revelations-of-jensen-huang-s-week-in-.md)
 * [2026-12-04 - [Education] Government backs proposed law extending compulsory sex education to 18](./2026-12-04-Education-government-backs-proposed-law-extending-compulsory.md)
