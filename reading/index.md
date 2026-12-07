@@ -1,6 +1,8 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-07 - [Technology] India's chipmaking ambitions are taking off, but the real challenge is ahead](./2026-12-07-Technology-india-s-chipmaking-ambitions-are-taking-off--but-t.md)
+* [2026-12-07 - [Arts] New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](./2026-12-07-Arts-new-plot-lines-and-corners-of-hogwarts---harry-pot.md)
 * [2026-12-06 - [Science] Five celestial events to look out for this winter](./2026-12-06-Science-five-celestial-events-to-look-out-for-this-winter.md)
 * [2026-12-06 - [Technology] Hits, misses and hidden gems - the games that made 2026](./2026-12-06-Technology-hits--misses-and-hidden-gems---the-games-that-made.md)
 * [2026-12-05 - [Arts] 15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham](./2026-12-05-Arts-15-pop-culture-moments-that-defined-2026---from-ba.md)
