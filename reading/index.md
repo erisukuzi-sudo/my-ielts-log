@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-08 - [Science] AI told the BBC how to build and detonate a bomb  ](./2026-12-08-Science-ai-told-the-bbc-how-to-build-and-detonate-a-bomb--.md)
+* [2026-12-08 - [Technology] Retail giant Woolworths websites down after new suspected cyberattack](./2026-12-08-Technology-retail-giant-woolworths-websites-down-after-new-su.md)
+* [2026-12-07 - [Education] Social media to be banned for under-16s from May](./2026-12-07-Education-social-media-to-be-banned-for-under-16s-from-may.md)
+* [2026-12-07 - [Arts] I'm A Celebrity 2026 winner crowned in series final](./2026-12-07-Arts-i-m-a-celebrity-2026-winner-crowned-in-series-fina.md)
 * [2026-12-07 - [Technology] India's chipmaking ambitions are taking off, but the real challenge is ahead](./2026-12-07-Technology-india-s-chipmaking-ambitions-are-taking-off--but-t.md)
 * [2026-12-07 - [Arts] New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](./2026-12-07-Arts-new-plot-lines-and-corners-of-hogwarts---harry-pot.md)
 * [2026-12-06 - [Science] Five celestial events to look out for this winter](./2026-12-06-Science-five-celestial-events-to-look-out-for-this-winter.md)
