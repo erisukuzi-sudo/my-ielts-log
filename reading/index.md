@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-09 - [Science] Scotland's climate risk outpacing preparedness, advisors warn](./2026-12-09-Science-scotland-s-climate-risk-outpacing-preparedness--ad.md)
+* [2026-12-09 - [Technology] AI warning from doctors as families blame ChatGPT for sons' deaths](./2026-12-09-Technology-ai-warning-from-doctors-as-families-blame-chatgpt-.md)
+* [2026-12-09 - [Education] More universities at risk of going bust, report says](./2026-12-09-Education-more-universities-at-risk-of-going-bust--report-sa.md)
+* [2026-12-08 - [Arts] Batman and Daredevil comic book author Frank Miller dies at 69](./2026-12-08-Arts-batman-and-daredevil-comic-book-author-frank-mille.md)
 * [2026-12-08 - [Science] AI told the BBC how to build and detonate a bomb  ](./2026-12-08-Science-ai-told-the-bbc-how-to-build-and-detonate-a-bomb--.md)
 * [2026-12-08 - [Technology] Retail giant Woolworths websites down after new suspected cyberattack](./2026-12-08-Technology-retail-giant-woolworths-websites-down-after-new-su.md)
 * [2026-12-07 - [Education] Social media to be banned for under-16s from May](./2026-12-07-Education-social-media-to-be-banned-for-under-16s-from-may.md)
