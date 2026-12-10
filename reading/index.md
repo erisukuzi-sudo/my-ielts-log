@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-10 - [Science] Tax rebates to help councils clear up illegal waste sites](./2026-12-10-Science-tax-rebates-to-help-councils-clear-up-illegal-wast.md)
+* [2026-12-10 - [Technology] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](./2026-12-10-Technology-nvidia-cuts-jensen-huang-s-pay-to--1-and-warns-of-.md)
+* [2026-12-10 - [Education] Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](./2026-12-10-Education-ofcom-not--shying-away-from-fight--with-tech-firms.md)
+* [2026-12-09 - [Arts] Inside the BBC funding crisis: Could it still clinch the deal it wants?](./2026-12-09-Arts-inside-the-bbc-funding-crisis--could-it-still-clin.md)
 * [2026-12-09 - [Science] Scotland's climate risk outpacing preparedness, advisors warn](./2026-12-09-Science-scotland-s-climate-risk-outpacing-preparedness--ad.md)
 * [2026-12-09 - [Technology] AI warning from doctors as families blame ChatGPT for sons' deaths](./2026-12-09-Technology-ai-warning-from-doctors-as-families-blame-chatgpt-.md)
 * [2026-12-09 - [Education] More universities at risk of going bust, report says](./2026-12-09-Education-more-universities-at-risk-of-going-bust--report-sa.md)
