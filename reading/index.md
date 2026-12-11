@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-11 - [Science] Scientists try to solve mystery of skeletons unearthed at Tower of London](./2026-12-11-Science-scientists-try-to-solve-mystery-of-skeletons-unear.md)
+* [2026-12-11 - [Technology] Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](./2026-12-11-Technology-huang-testimony-angers-us-lawmakers-despite-vow-to.md)
+* [2026-12-11 - [Arts] Don McLean, singer of American Pie, dies at 81](./2026-12-11-Arts-don-mclean--singer-of-american-pie--dies-at-81.md)
 * [2026-12-10 - [Science] Tax rebates to help councils clear up illegal waste sites](./2026-12-10-Science-tax-rebates-to-help-councils-clear-up-illegal-wast.md)
 * [2026-12-10 - [Technology] Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](./2026-12-10-Technology-nvidia-cuts-jensen-huang-s-pay-to--1-and-warns-of-.md)
 * [2026-12-10 - [Education] Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](./2026-12-10-Education-ofcom-not--shying-away-from-fight--with-tech-firms.md)
