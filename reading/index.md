@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-12 - [Science] Rare bats get £260,000 home renovation to protect species](./2026-12-12-Science-rare-bats-get--260-000-home-renovation-to-protect-.md)
+* [2026-12-12 - [Technology] Ryanair and Jet2 hit by data breach on 575,000 passengers](./2026-12-12-Technology-ryanair-and-jet2-hit-by-data-breach-on-575-000-pas.md)
+* [2026-12-12 - [Arts] Gotye sues Doechii over sample from Somebody That I Used To Know](./2026-12-12-Arts-gotye-sues-doechii-over-sample-from-somebody-that-.md)
 * [2026-12-11 - [Science] Scientists try to solve mystery of skeletons unearthed at Tower of London](./2026-12-11-Science-scientists-try-to-solve-mystery-of-skeletons-unear.md)
 * [2026-12-11 - [Technology] Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales](./2026-12-11-Technology-huang-testimony-angers-us-lawmakers-despite-vow-to.md)
 * [2026-12-11 - [Arts] Don McLean, singer of American Pie, dies at 81](./2026-12-11-Arts-don-mclean--singer-of-american-pie--dies-at-81.md)
