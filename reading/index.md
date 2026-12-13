@@ -1,6 +1,8 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-13 - [Science] Escaped tiger recaptured alive in India after a week on loose](./2026-12-13-Science-escaped-tiger-recaptured-alive-in-india-after-a-we.md)
+* [2026-12-12 - [Arts] Lacey Turner forced to withdraw from Strictly after injury](./2026-12-12-Arts-lacey-turner-forced-to-withdraw-from-strictly-afte.md)
 * [2026-12-12 - [Science] Rare bats get £260,000 home renovation to protect species](./2026-12-12-Science-rare-bats-get--260-000-home-renovation-to-protect-.md)
 * [2026-12-12 - [Technology] Ryanair and Jet2 hit by data breach on 575,000 passengers](./2026-12-12-Technology-ryanair-and-jet2-hit-by-data-breach-on-575-000-pas.md)
 * [2026-12-12 - [Arts] Gotye sues Doechii over sample from Somebody That I Used To Know](./2026-12-12-Arts-gotye-sues-doechii-over-sample-from-somebody-that-.md)
