@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-14 - [Science] Geminid meteor shower peaks in one of the most active displays of the year](./2026-12-14-Science-geminid-meteor-shower-peaks-in-one-of-the-most-act.md)
+* [2026-12-14 - [Technology] Meta resolves outage after Instagram, Facebook and WhatsApp go down](./2026-12-14-Technology-meta-resolves-outage-after-instagram--facebook-and.md)
+* [2026-12-13 - [Arts] Lacey Turner quit Strictly with suspected broken rib](./2026-12-13-Arts-lacey-turner-quit-strictly-with-suspected-broken-r.md)
 * [2026-12-13 - [Science] Escaped tiger recaptured alive in India after a week on loose](./2026-12-13-Science-escaped-tiger-recaptured-alive-in-india-after-a-we.md)
 * [2026-12-12 - [Arts] Lacey Turner forced to withdraw from Strictly after injury](./2026-12-12-Arts-lacey-turner-forced-to-withdraw-from-strictly-afte.md)
 * [2026-12-12 - [Science] Rare bats get £260,000 home renovation to protect species](./2026-12-12-Science-rare-bats-get--260-000-home-renovation-to-protect-.md)
