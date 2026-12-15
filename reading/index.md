@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-15 - [Science] Ursid meteor shower to light up the night sky this week](./2026-12-15-Science-ursid-meteor-shower-to-light-up-the-night-sky-this.md)
+* [2026-12-15 - [Technology] Tesla's self-driving system approved for whole of EU](./2026-12-15-Technology-tesla-s-self-driving-system-approved-for-whole-of-.md)
+* [2026-12-15 - [Arts] Clare Balding named as new Desert Island Discs presenter](./2026-12-15-Arts-clare-balding-named-as-new-desert-island-discs-pre.md)
 * [2026-12-14 - [Science] Geminid meteor shower peaks in one of the most active displays of the year](./2026-12-14-Science-geminid-meteor-shower-peaks-in-one-of-the-most-act.md)
 * [2026-12-14 - [Technology] Meta resolves outage after Instagram, Facebook and WhatsApp go down](./2026-12-14-Technology-meta-resolves-outage-after-instagram--facebook-and.md)
 * [2026-12-13 - [Arts] Lacey Turner quit Strictly with suspected broken rib](./2026-12-13-Arts-lacey-turner-quit-strictly-with-suspected-broken-r.md)
