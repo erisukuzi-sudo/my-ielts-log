@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-16 - [Science] 'Deepfake' among 100 new AI terms developed for BSL users](./2026-12-16-Science--deepfake--among-100-new-ai-terms-developed-for-bs.md)
+* [2026-12-16 - [Technology] Australian retail giant Woolworths says hacked websites will be down until next year](./2026-12-16-Technology-australian-retail-giant-woolworths-says-hacked-web.md)
+* [2026-12-15 - [Education] Ofsted chief says it must inspect schools 'without fear or favour' after criticism](./2026-12-15-Education-ofsted-chief-says-it-must-inspect-schools--without.md)
+* [2026-12-16 - [Arts] Avengers Doomsday: Reviews pan Marvel's hyped reunion](./2026-12-16-Arts-avengers-doomsday--reviews-pan-marvel-s-hyped-reun.md)
 * [2026-12-15 - [Science] Ursid meteor shower to light up the night sky this week](./2026-12-15-Science-ursid-meteor-shower-to-light-up-the-night-sky-this.md)
 * [2026-12-15 - [Technology] Tesla's self-driving system approved for whole of EU](./2026-12-15-Technology-tesla-s-self-driving-system-approved-for-whole-of-.md)
 * [2026-12-15 - [Arts] Clare Balding named as new Desert Island Discs presenter](./2026-12-15-Arts-clare-balding-named-as-new-desert-island-discs-pre.md)
