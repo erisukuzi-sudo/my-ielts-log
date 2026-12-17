@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-17 - [Science] 2026 will be warmest year ever for UK, Met Office says](./2026-12-17-Science-2026-will-be-warmest-year-ever-for-uk--met-office-.md)
+* [2026-12-17 - [Technology] Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks](./2026-12-17-Technology-microsoft-and-amazon-join-trump-s-ai-accord-as-tec.md)
+* [2026-12-16 - [Education] Meta launches changes for teens in US following $18bn settlement](./2026-12-16-Education-meta-launches-changes-for-teens-in-us-following--1.md)
+* [2026-12-17 - [Arts] Robert Pattinson will be 'a rock star James Bond', director says](./2026-12-17-Arts-robert-pattinson-will-be--a-rock-star-james-bond--.md)
 * [2026-12-16 - [Science] 'Deepfake' among 100 new AI terms developed for BSL users](./2026-12-16-Science--deepfake--among-100-new-ai-terms-developed-for-bs.md)
 * [2026-12-16 - [Technology] Australian retail giant Woolworths says hacked websites will be down until next year](./2026-12-16-Technology-australian-retail-giant-woolworths-says-hacked-web.md)
 * [2026-12-15 - [Education] Ofsted chief says it must inspect schools 'without fear or favour' after criticism](./2026-12-15-Education-ofsted-chief-says-it-must-inspect-schools--without.md)
