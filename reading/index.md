@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-17 - [Science] Plastic wet wipes ban begins in Wales despite legal limits on enforcement](./2026-12-17-Science-plastic-wet-wipes-ban-begins-in-wales-despite-lega.md)
+* [2026-12-18 - [Technology] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](./2026-12-18-Technology--chaos-phase-of-cyber-security-is-here----how-one-.md)
+* [2026-12-17 - [Education] TikTok fined €1.9bn and told to stop 'addictive features'](./2026-12-17-Education-tiktok-fined--1-9bn-and-told-to-stop--addictive-fe.md)
+* [2026-12-17 - [Arts] Avengers director tells fans to 'form your own opinions' following poor reviews](./2026-12-17-Arts-avengers-director-tells-fans-to--form-your-own-opi.md)
 * [2026-12-17 - [Science] 2026 will be warmest year ever for UK, Met Office says](./2026-12-17-Science-2026-will-be-warmest-year-ever-for-uk--met-office-.md)
 * [2026-12-17 - [Technology] Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks](./2026-12-17-Technology-microsoft-and-amazon-join-trump-s-ai-accord-as-tec.md)
 * [2026-12-16 - [Education] Meta launches changes for teens in US following $18bn settlement](./2026-12-16-Education-meta-launches-changes-for-teens-in-us-following--1.md)
