@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-18 - [Science] At least 21 killed by mudslide in Peruvian Andes](./2026-12-18-Science-at-least-21-killed-by-mudslide-in-peruvian-andes.md)
+* [2026-12-18 - [Technology] 007 will return - James Bond game sequel revealed to be in the works](./2026-12-18-Technology-007-will-return---james-bond-game-sequel-revealed-.md)
+* [2026-12-18 - [Education] Meta loses legal challenge against Ofcom's Online Safety Act fines](./2026-12-18-Education-meta-loses-legal-challenge-against-ofcom-s-online-.md)
+* [2026-12-19 - [Arts] 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony ](./2026-12-19-Arts--spirit-just-fell-out-of-my-body----rihanna-detail.md)
 * [2026-12-17 - [Science] Plastic wet wipes ban begins in Wales despite legal limits on enforcement](./2026-12-17-Science-plastic-wet-wipes-ban-begins-in-wales-despite-lega.md)
 * [2026-12-18 - [Technology] 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](./2026-12-18-Technology--chaos-phase-of-cyber-security-is-here----how-one-.md)
 * [2026-12-17 - [Education] TikTok fined €1.9bn and told to stop 'addictive features'](./2026-12-17-Education-tiktok-fined--1-9bn-and-told-to-stop--addictive-fe.md)
