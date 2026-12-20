@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-20 - [Science] Discovering birdsong's secret language during my painful year](./2026-12-20-Science-discovering-birdsong-s-secret-language-during-my-p.md)
+* [2026-12-20 - [Technology] I asked an AI bot to make my phone calls. Here's what happened](./2026-12-20-Technology-i-asked-an-ai-bot-to-make-my-phone-calls--here-s-w.md)
+* [2026-12-19 - [Education] Cambridge chancellor denies misconduct towards students after university investigation](./2026-12-19-Education-cambridge-chancellor-denies-misconduct-towards-stu.md)
+* [2026-12-19 - [Arts] Strictly Come Dancing crowns its latest winner ](./2026-12-19-Arts-strictly-come-dancing-crowns-its-latest-winner-.md)
 * [2026-12-18 - [Science] At least 21 killed by mudslide in Peruvian Andes](./2026-12-18-Science-at-least-21-killed-by-mudslide-in-peruvian-andes.md)
 * [2026-12-18 - [Technology] 007 will return - James Bond game sequel revealed to be in the works](./2026-12-18-Technology-007-will-return---james-bond-game-sequel-revealed-.md)
 * [2026-12-18 - [Education] Meta loses legal challenge against Ofcom's Online Safety Act fines](./2026-12-18-Education-meta-loses-legal-challenge-against-ofcom-s-online-.md)
