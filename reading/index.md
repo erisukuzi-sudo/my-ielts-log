@@ -1,6 +1,8 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-20 - [Science] Storm to cause 'problems with Christmas travel' in the US](./2026-12-20-Science-storm-to-cause--problems-with-christmas-travel--in.md)
+* [2026-12-20 - [Arts] 'Dunesday' helps smash US box office record with $465m weekend](./2026-12-20-Arts--dunesday--helps-smash-us-box-office-record-with--.md)
 * [2026-12-20 - [Science] Discovering birdsong's secret language during my painful year](./2026-12-20-Science-discovering-birdsong-s-secret-language-during-my-p.md)
 * [2026-12-20 - [Technology] I asked an AI bot to make my phone calls. Here's what happened](./2026-12-20-Technology-i-asked-an-ai-bot-to-make-my-phone-calls--here-s-w.md)
 * [2026-12-19 - [Education] Cambridge chancellor denies misconduct towards students after university investigation](./2026-12-19-Education-cambridge-chancellor-denies-misconduct-towards-stu.md)
