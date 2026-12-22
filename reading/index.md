@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-22 - [Science] Thousands without power in northwest US as winter storm threatens Christmas travel](./2026-12-22-Science-thousands-without-power-in-northwest-us-as-winter-.md)
+* [2026-12-22 - [Technology] US passes bill to ban prediction market bets on death and war](./2026-12-22-Technology-us-passes-bill-to-ban-prediction-market-bets-on-de.md)
+* [2026-12-21 - [Arts] Four Seasons singer Frankie Valli dies aged 92 ](./2026-12-21-Arts-four-seasons-singer-frankie-valli-dies-aged-92-.md)
 * [2026-12-20 - [Science] Storm to cause 'problems with Christmas travel' in the US](./2026-12-20-Science-storm-to-cause--problems-with-christmas-travel--in.md)
 * [2026-12-20 - [Arts] 'Dunesday' helps smash US box office record with $465m weekend](./2026-12-20-Arts--dunesday--helps-smash-us-box-office-record-with--.md)
 * [2026-12-20 - [Science] Discovering birdsong's secret language during my painful year](./2026-12-20-Science-discovering-birdsong-s-secret-language-during-my-p.md)
