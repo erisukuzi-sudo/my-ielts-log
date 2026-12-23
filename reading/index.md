@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-23 - [Science] SpaceX completes first full recovery of Starship rocket](./2026-12-23-Science-spacex-completes-first-full-recovery-of-starship-r.md)
+* [2026-12-23 - [Technology] Why TV prices are beating inflation](./2026-12-23-Technology-why-tv-prices-are-beating-inflation.md)
+* [2026-12-22 - [Arts] Avengers: Doomsday post-credits scene added to all screenings after outcry](./2026-12-22-Arts-avengers--doomsday-post-credits-scene-added-to-all.md)
 * [2026-12-22 - [Science] Thousands without power in northwest US as winter storm threatens Christmas travel](./2026-12-22-Science-thousands-without-power-in-northwest-us-as-winter-.md)
 * [2026-12-22 - [Technology] US passes bill to ban prediction market bets on death and war](./2026-12-22-Technology-us-passes-bill-to-ban-prediction-market-bets-on-de.md)
 * [2026-12-21 - [Arts] Four Seasons singer Frankie Valli dies aged 92 ](./2026-12-21-Arts-four-seasons-singer-frankie-valli-dies-aged-92-.md)
