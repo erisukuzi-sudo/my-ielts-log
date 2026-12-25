@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-25 - [Science] Christmas Eve storm bring flight chaos and flood warnings to US](./2026-12-25-Science-christmas-eve-storm-bring-flight-chaos-and-flood-w.md)
+* [2026-12-24 - [Technology] Sale of Meta smart glasses banned in Netherlands](./2026-12-24-Technology-sale-of-meta-smart-glasses-banned-in-netherlands.md)
+* [2026-12-24 - [Arts] Musicians' emotional tribute to Glen Hansard at Christmas Eve busk](./2026-12-24-Arts-musicians--emotional-tribute-to-glen-hansard-at-ch.md)
 * [2026-12-24 - [Science] Final and biggest supermoon of 2026 brightens night sky around the world](./2026-12-24-Science-final-and-biggest-supermoon-of-2026-brightens-nigh.md)
 * [2026-12-23 - [Technology] Musk's SpaceX says it restricted Starlink in Ukraine over drone use](./2026-12-23-Technology-musk-s-spacex-says-it-restricted-starlink-in-ukrai.md)
 * [2026-12-23 - [Arts] Five of Clint Eastwood's essential films and how to watch them](./2026-12-23-Arts-five-of-clint-eastwood-s-essential-films-and-how-t.md)
