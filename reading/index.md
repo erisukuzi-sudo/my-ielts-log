@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-25 - [Science] US storms leave thousands without power and travel disrupted on Christmas Day](./2026-12-25-Science-us-storms-leave-thousands-without-power-and-travel.md)
+* [2026-12-26 - [Technology] German voice actors who fear being dubbed out of existence by AI](./2026-12-26-Technology-german-voice-actors-who-fear-being-dubbed-out-of-e.md)
+* [2026-12-25 - [Arts] Wham's Last Christmas makes history as the 75th Christmas number one](./2026-12-25-Arts-wham-s-last-christmas-makes-history-as-the-75th-ch.md)
 * [2026-12-25 - [Science] Christmas Eve storm bring flight chaos and flood warnings to US](./2026-12-25-Science-christmas-eve-storm-bring-flight-chaos-and-flood-w.md)
 * [2026-12-24 - [Technology] Sale of Meta smart glasses banned in Netherlands](./2026-12-24-Technology-sale-of-meta-smart-glasses-banned-in-netherlands.md)
 * [2026-12-24 - [Arts] Musicians' emotional tribute to Glen Hansard at Christmas Eve busk](./2026-12-24-Arts-musicians--emotional-tribute-to-glen-hansard-at-ch.md)
