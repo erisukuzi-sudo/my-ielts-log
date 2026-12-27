@@ -1,6 +1,8 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-26 - [Science] US storm continues to disrupt holiday travel ](./2026-12-26-Science-us-storm-continues-to-disrupt-holiday-travel-.md)
+* [2026-12-26 - [Arts] Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels ](./2026-12-26-Arts-harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-.md)
 * [2026-12-25 - [Science] US storms leave thousands without power and travel disrupted on Christmas Day](./2026-12-25-Science-us-storms-leave-thousands-without-power-and-travel.md)
 * [2026-12-26 - [Technology] German voice actors who fear being dubbed out of existence by AI](./2026-12-26-Technology-german-voice-actors-who-fear-being-dubbed-out-of-e.md)
 * [2026-12-25 - [Arts] Wham's Last Christmas makes history as the 75th Christmas number one](./2026-12-25-Arts-wham-s-last-christmas-makes-history-as-the-75th-ch.md)
