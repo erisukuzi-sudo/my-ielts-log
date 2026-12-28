@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-27 - [Science] US northeast braces for another powerful winter storm ](./2026-12-27-Science-us-northeast-braces-for-another-powerful-winter-st.md)
+* [2026-12-28 - [Technology] Indian courts have more than 50 million pending cases - can AI help?](./2026-12-28-Technology-indian-courts-have-more-than-50-million-pending-ca.md)
+* [2026-12-27 - [Arts] Ruth Jones rules out return of Gavin and Stacey to screens](./2026-12-27-Arts-ruth-jones-rules-out-return-of-gavin-and-stacey-to.md)
 * [2026-12-26 - [Science] US storm continues to disrupt holiday travel ](./2026-12-26-Science-us-storm-continues-to-disrupt-holiday-travel-.md)
 * [2026-12-26 - [Arts] Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels ](./2026-12-26-Arts-harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-.md)
 * [2026-12-25 - [Science] US storms leave thousands without power and travel disrupted on Christmas Day](./2026-12-25-Science-us-storms-leave-thousands-without-power-and-travel.md)
