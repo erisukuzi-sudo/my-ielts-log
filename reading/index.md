@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-28 - [Science] 'Fireball' meteor shower to end the year and start 2027](./2026-12-28-Science--fireball--meteor-shower-to-end-the-year-and-start.md)
+* [2026-12-29 - [Technology] VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027](./2026-12-29-Technology-vr-glasses--new-xbox-and-116-inch-tvs---five-gadge.md)
+* [2026-12-29 - [Education] Special educational needs reform rollout 'patchy', minister says](./2026-12-29-Education-special-educational-needs-reform-rollout--patchy--.md)
 * [2026-12-27 - [Science] US northeast braces for another powerful winter storm ](./2026-12-27-Science-us-northeast-braces-for-another-powerful-winter-st.md)
 * [2026-12-28 - [Technology] Indian courts have more than 50 million pending cases - can AI help?](./2026-12-28-Technology-indian-courts-have-more-than-50-million-pending-ca.md)
 * [2026-12-27 - [Arts] Ruth Jones rules out return of Gavin and Stacey to screens](./2026-12-27-Arts-ruth-jones-rules-out-return-of-gavin-and-stacey-to.md)
