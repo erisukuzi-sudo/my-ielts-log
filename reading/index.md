@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-30 - [Science] Four dead after storms in US northeast as West Coast braces for severe weather](./2026-12-30-Science-four-dead-after-storms-in-us-northeast-as-west-coa.md)
+* [2026-12-30 - [Technology] Google says cutting-edge AI code stolen in Christmas hack](./2026-12-30-Technology-google-says-cutting-edge-ai-code-stolen-in-christm.md)
+* [2026-12-29 - [Arts] Harry Potter series reaches 46.8m global viewers, Skydance says](./2026-12-29-Arts-harry-potter-series-reaches-46-8m-global-viewers--.md)
 * [2026-12-28 - [Science] 'Fireball' meteor shower to end the year and start 2027](./2026-12-28-Science--fireball--meteor-shower-to-end-the-year-and-start.md)
 * [2026-12-29 - [Technology] VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027](./2026-12-29-Technology-vr-glasses--new-xbox-and-116-inch-tvs---five-gadge.md)
 * [2026-12-29 - [Education] Special educational needs reform rollout 'patchy', minister says](./2026-12-29-Education-special-educational-needs-reform-rollout--patchy--.md)
