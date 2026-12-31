@@ -1,6 +1,10 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2026-12-31 - [Science] California's Rose Parade postponed for first time ever over relentless storm](./2026-12-31-Science-california-s-rose-parade-postponed-for-first-time-.md)
+* [2026-12-31 - [Technology] Australian supermarket giant Woolworths says cyber-attack cost it $647m](./2026-12-31-Technology-australian-supermarket-giant-woolworths-says-cyber.md)
+* [2026-12-30 - [Education] Mums who pushed for online safety changes get New Year Honours](./2026-12-30-Education-mums-who-pushed-for-online-safety-changes-get-new-.md)
+* [2026-12-30 - [Arts] Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list](./2026-12-30-Arts-nick-park--shirley-ballas-and-lando-norris-lead-ne.md)
 * [2026-12-30 - [Science] Four dead after storms in US northeast as West Coast braces for severe weather](./2026-12-30-Science-four-dead-after-storms-in-us-northeast-as-west-coa.md)
 * [2026-12-30 - [Technology] Google says cutting-edge AI code stolen in Christmas hack](./2026-12-30-Technology-google-says-cutting-edge-ai-code-stolen-in-christm.md)
 * [2026-12-29 - [Arts] Harry Potter series reaches 46.8m global viewers, Skydance says](./2026-12-29-Arts-harry-potter-series-reaches-46-8m-global-viewers--.md)
