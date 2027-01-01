@@ -1,6 +1,9 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2027-01-01 - [Science] Tornado hits LA as powerful storm upends California New Year celebrations ](./2027-01-01-Science-tornado-hits-la-as-powerful-storm-upends-californi.md)
+* [2026-12-31 - [Technology] Trump signs legislation to ban Chinese cars from US market](./2026-12-31-Technology-trump-signs-legislation-to-ban-chinese-cars-from-u.md)
+* [2026-12-31 - [Arts] Actor sues over Grand Theft Auto 6 character's resemblance to him](./2026-12-31-Arts-actor-sues-over-grand-theft-auto-6-character-s-res.md)
 * [2026-12-31 - [Science] California's Rose Parade postponed for first time ever over relentless storm](./2026-12-31-Science-california-s-rose-parade-postponed-for-first-time-.md)
 * [2026-12-31 - [Technology] Australian supermarket giant Woolworths says cyber-attack cost it $647m](./2026-12-31-Technology-australian-supermarket-giant-woolworths-says-cyber.md)
 * [2026-12-30 - [Education] Mums who pushed for online safety changes get New Year Honours](./2026-12-30-Education-mums-who-pushed-for-online-safety-changes-get-new-.md)
