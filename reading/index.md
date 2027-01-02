@@ -1,6 +1,8 @@
 # 🌍 Extensive Reading Library
 Welcome to your daily BBC archive.
 
+* [2027-01-02 - [Science] Another solar eclipse? Five celestial highlights to look forward to in 2027](./2027-01-02-Science-another-solar-eclipse--five-celestial-highlights-t.md)
+* [2027-01-01 - [Arts] Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73](./2027-01-01-Arts-louie-p-rez--co-founder-of-la-bamba-hitmakers-los-.md)
 * [2027-01-01 - [Science] Tornado hits LA as powerful storm upends California New Year celebrations ](./2027-01-01-Science-tornado-hits-la-as-powerful-storm-upends-californi.md)
 * [2026-12-31 - [Technology] Trump signs legislation to ban Chinese cars from US market](./2026-12-31-Technology-trump-signs-legislation-to-ban-chinese-cars-from-u.md)
 * [2026-12-31 - [Arts] Actor sues over Grand Theft Auto 6 character's resemblance to him](./2026-12-31-Arts-actor-sues-over-grand-theft-auto-6-character-s-res.md)
